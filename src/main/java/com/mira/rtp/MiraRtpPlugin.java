@@ -63,7 +63,7 @@ public final class MiraRtpPlugin extends JavaPlugin implements CommandExecutor, 
                 "Async safe-location search, MiraFactions wilderness filtering and Core cooldown integration ready");
 
         getServer().getPluginManager().registerEvents(this, this);
-        getLogger().info("MiraRTP v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("MiraRTP v" + getDescription().getVersion() + " enabled.");
     }
 
     @Override
