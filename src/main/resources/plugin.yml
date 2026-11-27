@@ -1,7 +1,7 @@
 name: MiraRTP
 version: 0.1.2
 main: com.mira.rtp.MiraRtpPlugin
-api-version: '1.21'
+api-version: '1.18'
 author: FiveSOCE
 description: Safe async wilderness random teleport for the Mira ecosystem.
 depend: [MiraCore, MiraFactions]
