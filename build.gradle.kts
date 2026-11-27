@@ -66,4 +66,4 @@ tasks.withType<JavaCompile>().configureEach {
     options.release.set(bytecodeJavaVersion.get())
 }
 
-tasks.jar { archiveFileName.set("MiraRTP-${project.version}.jar") }
+tasks.jar { archiveFileName.set("MiraRTP_1.18.2.jar") }
