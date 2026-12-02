@@ -25,7 +25,7 @@ import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ThreadLocalRandom;
 
-public final class MiraRtpPlugin extends JavaPlugin implements CommandExecutor, TabCompleter, Listener {
+public class MiraRtpPlugin extends JavaPlugin implements CommandExecutor, TabCompleter, Listener {
     private static final String COOLDOWN_KEY = "mirartp.use";
 
     private final Set<UUID> searching = ConcurrentHashMap.newKeySet();
@@ -63,7 +63,7 @@ public final class MiraRtpPlugin extends JavaPlugin implements CommandExecutor, 
                 "Async safe-location search, MiraFactions wilderness filtering and Core cooldown integration ready");
 
         getServer().getPluginManager().registerEvents(this, this);
-        getLogger().info("MiraRTP v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("ValkyriaRTP v" + getPluginMeta().getVersion() + " enabled.");
     }
 
     @Override

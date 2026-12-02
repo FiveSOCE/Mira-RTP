@@ -1,4 +1,4 @@
-# MiraRTP
+# ValkyriaRTP
 
 Safe async wilderness random teleport for the Mira ecosystem.
 
@@ -6,14 +6,14 @@ Safe async wilderness random teleport for the Mira ecosystem.
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | `MiraRTP_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-RTP/releases/download/dev-1.18.2/MiraRTP_1.18.2.jar) |
-| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | Not yet published | [Check releases](https://github.com/FiveSOCE/Mira-RTP/releases) |
+| **Paper 1.18.2** | 17 | `MiraRTP_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-RTP/releases/download/dev-1.18.2/MiraRTP_1.18.2.jar) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaRTP_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-RTP/actions) |
 
-**Build status:** Version-specific direct links are provided where published. A GitHub Actions or Releases link means the corresponding versioned JAR has not been verified. Compilation alone does not establish in-game compatibility; intermediate versions 1.19–1.21.10 remain unverified unless specifically documented.
+**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
-[Legacy source](https://github.com/FiveSOCE/Mira-RTP/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-RTP) · [All releases](https://github.com/FiveSOCE/Mira-RTP/releases)
+[Legacy source](https://github.com/FiveSOCE/Valkyria-RTP/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Valkyria-RTP) · [All releases](https://github.com/FiveSOCE/Valkyria-RTP/releases)
 
 ## Dependencies and installation
 
@@ -24,7 +24,7 @@ Safe async wilderness random teleport for the Mira ecosystem.
 - Multiverse-Core optional when the configured target world is managed by Multiverse
 - MiraCosmetics optional/recommended for centralized teleport effects
 
-MiraRTP deliberately contains no combat-tag logic. CombatTag remains a separate future plugin.
+ValkyriaRTP deliberately contains no combat-tag logic. CombatTag remains a separate future plugin.
 
 ## Search and Safety
 
@@ -50,7 +50,7 @@ Cooldowns use MiraCore's shared `CooldownService` and start only after a success
 
 ## Cosmetics
 
-MiraRTP does not create its own teleport particles. MiraCosmetics v0.1.1 listens to successful Paper player teleport events globally, so an RTP teleport automatically uses the player's configured TELEPORT cosmetic without duplicated visual logic.
+ValkyriaRTP does not create its own teleport particles. MiraCosmetics v0.1.1 listens to successful Paper player teleport events globally, so an RTP teleport automatically uses the player's configured TELEPORT cosmetic without duplicated visual logic.
 
 ## Commands
 
@@ -80,3 +80,7 @@ Successful teleports can be recorded in MiraCore audit history, including destin
 | `mirartp.use` | true | Allows use of /rtp. |
 | `mirartp.bypass.cooldown` | op | Bypasses the RTP cooldown. |
 | `mirartp.admin` | op | Allows /rtp reload. |
+
+## Migration compatibility
+
+Legacy Java API and event classes, permission nodes, configuration, safe location checks and faction territory restrictions remain supported. Existing files are copied without overwriting destination files. Back up both directories and never install both JARs. Verify teleport behavior on staging.

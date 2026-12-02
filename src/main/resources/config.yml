@@ -42,7 +42,7 @@ audit:
   successful-teleports: true
 
 messages:
-  prefix: '&5&lMira &8>> &r'
+  prefix: '&5&lValkyria &8>> &r'
   searching: '&7Searching for a safe location in &f%world%&7...'
   already-searching: '&eAn RTP search is already running for you.'
   success: '&aTeleported to wilderness at &f%x%&7, &f%z%&a.'

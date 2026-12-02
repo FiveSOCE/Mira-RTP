@@ -1,9 +1,10 @@
-name: MiraRTP
+name: ValkyriaRTP
+provides: [MiraRTP]
 version: 0.1.2
-main: com.mira.rtp.MiraRtpPlugin
+main: com.valkyria.rtp.ValkyriaRtpPlugin
 api-version: '1.21'
 author: FiveSOCE
-description: Safe async wilderness random teleport for the Mira ecosystem.
+description: Safe async wilderness random teleport for the Valkyria ecosystem.
 depend: [MiraCore, MiraFactions]
 softdepend: [Multiverse-Core, MiraCosmetics]
 commands:
@@ -21,3 +22,18 @@ permissions:
   mirartp.admin:
     description: Allows /rtp reload.
     default: op
+
+  valkyriartp.use:
+    default: false
+    children:
+      mirartp.use: true
+
+  valkyriartp.admin:
+    default: false
+    children:
+      mirartp.admin: true
+
+  valkyriartp.bypass.cooldown:
+    default: false
+    children:
+      mirartp.bypass.cooldown: true

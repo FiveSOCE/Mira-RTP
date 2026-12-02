@@ -3,7 +3,7 @@ import java.security.MessageDigest
 
 plugins { java }
 
-group = "com.mira"
+group = "com.valkyria"
 version = "0.1.2"
 
 repositories {
@@ -66,4 +66,4 @@ tasks.withType<JavaCompile>().configureEach {
     options.release.set(bytecodeJavaVersion.get())
 }
 
-tasks.jar { archiveFileName.set("MiraRTP-${project.version}.jar") }
+tasks.jar { archiveFileName.set("ValkyriaRTP_1.21.11-26.3.jar") }
