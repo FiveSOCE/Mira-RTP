@@ -7,9 +7,9 @@ Safe async wilderness random teleport for the Mira ecosystem.
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraRTP_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-RTP/releases/download/dev-1.18.2/MiraRTP_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaRTP_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-RTP/actions) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaRTP_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-RTP/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaRTP_1.21.11-26.3.jar) |
 
-**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 46872175369](https://github.com/FiveSOCE/Valkyria-RTP/actions/runs/46872175369)), source `8a572fccdf5fa16723dc8ff3183d376dba793829`. Published JAR SHA-256: `bbb43e7721f762df495c90e1a29682c2f81766a1c190924edc4a790047f07ab4`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
